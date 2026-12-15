@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639 142">
+ <defs>
+  <linearGradient id="stone" x2="0" y2="1">
+   <stop stop-color="#ac9e8f"/><stop offset=".15" stop-color="#fff9e9"/><stop offset=".46" stop-color="#efeadd"/><stop offset=".64" stop-color="#c6bcae"/><stop offset=".83" stop-color="#fff9eb"/><stop offset="1" stop-color="#aaa196"/>
+  </linearGradient>
+  <filter id="grain">
+   <feTurbulence type="fractalNoise" baseFrequency=".36" numOctaves="3" stitchTiles="stitch" result="noise"/>
+   <feColorMatrix in="noise" type="saturate" values="0"/>
+   <feComponentTransfer><feFuncA type="linear" slope=".5"/></feComponentTransfer>
+   <feComposite in2="SourceGraphic" operator="in"/>
+   <feBlend in2="SourceGraphic" mode="multiply"/>
+  </filter>
+ </defs>
+ <g fill="url(#stone)" stroke="#fff4de" stroke-width=".85" filter="url(#grain)">
+  <path d="M89 6 88 35Q82 10 57 11C26 11 23 35 49 49L76 64C118 88 95 124 54 125Q30 125 12 136L1 139Q8 134 18 106Q28 119 51 119C80 119 91 94 66 80L36 63C-1 41 13 5 56 5Q80 5 89 10Z"/>
+  <path d="M120 20H165Q151 23 151 32V105Q151 115 165 117H120Q134 115 134 105V32Q134 23 120 20Z"/>
+  <path d="M184 20H211L285 94V33Q285 22 271 20H307Q293 22 293 33V123L205 38V104Q205 115 219 117H183Q197 115 197 104V33Q197 24 184 20Z"/>
+  <path d="M322 16Q325 20 338 20H408Q418 20 423 16L420 42Q419 26 406 26H381V104Q381 115 395 117H350Q364 115 364 104V26H338Q326 26 319 42Z"/>
+  <path d="M441 20H504L516 18V41Q513 26 502 26H470V64H496Q505 64 508 55V79Q505 70 496 70H470V102Q470 111 477 111H499Q515 111 522 94L517 117H440Q453 115 453 104V33Q453 22 441 20Z"/>
+  <path d="M541 20H588Q572 22 572 32V106Q572 114 584 114H606Q629 114 637 87L629 134Q622 125 597 121Q581 118 541 117Q555 115 555 105V33Q555 22 541 20Z"/>
+ </g>
+</svg>
